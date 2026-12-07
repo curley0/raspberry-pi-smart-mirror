@@ -1,0 +1,6 @@
+config/config.js
+.env
+*.tar.gz
+node_modules/
+__pycache__/
+*.log
